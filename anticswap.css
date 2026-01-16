@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  background: #1d2727;
+  font-family: Arial, sans-serif;
+}
+
+/* Swap Card */
+.swap-card {
+  width: 360px;
+  margin: 80px auto;
+  background: #2badc4;
+  padding: 25px;
+  border-radius: 25px;
+  border: 3px solid rgb(47, 178, 11);
+}
+
+.swap-card h2 {
+  margin-bottom: 20px;
+}
+
+/* Input Box */
+.input-box {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.input-box label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.token {
+  position: absolute;
+  right: 15px;
+  top: 35px;
+  font-weight: bold;
+}
+
+/* Arrow */
+.arrow {
+  text-align: center;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+/* Button */
+.swap-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
